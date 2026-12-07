@@ -1,18 +1,14 @@
-# Use Debian-based Ruby image (not Alpine) for better native extension support
-FROM ruby:3.1
+# Slim Debian-based Ruby image (not Alpine) for better native extension support
+FROM ruby:3.3-slim
 
-# Set working directory
 WORKDIR /app
 
-# Install necessary packages
+# build-essential: native gems (eventmachine, google-protobuf, ffi); git: used inside the dev container
 RUN apt-get update -qq && \
-    apt-get install -y build-essential git cmake libprotobuf-dev protobuf-compiler nodejs npm
+    apt-get install -y --no-install-recommends build-essential git && \
+    rm -rf /var/lib/apt/lists/*
 
-# Install bundler and jekyll
-RUN gem install bundler jekyll
-
-# Copy project files into container
-COPY . .
-
-# Install dependencies (will use your Gemfile)
+# Copy only the gem manifests so this layer is cached until the Gemfile changes.
+# The site source itself is bind-mounted by the dev container, not copied.
+COPY Gemfile Gemfile.lock ./
 RUN bundle install
