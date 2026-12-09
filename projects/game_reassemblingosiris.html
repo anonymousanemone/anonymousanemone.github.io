@@ -2,6 +2,52 @@
 layout: page
 title: That Time I Got Out of Jail by Reassembling Osiris
 wip: true
+
+concepts:
+  - label: "Abydos"
+    text: "Abydos, one of ancient Egypt's most important sacred cities, was the principal cult center of Osiris. Located behind the Temple of Seti I, the Osireion is a monumental subterranean structure forming part of Seti I's funerary complex. Its central hall is built from massive granite monoliths with limestone walls faced in sandstone and roofed with large granite beams. At its center is a stone-paved island surrounded by a deep, water-filled channel, with a series of small chambers and a rear chamber beyond the main hall."
+    image: "/assets/images/game/reassemblingosiris/abydos.png"
+    alt: "Osireion map"
+
+  - label: "Amarna"
+    text: ""
+    image: "/assets/images/game/reassemblingosiris/amarna.png"
+    alt: "Amarna map"
+
+  - label: "Busiris"
+    text: ""
+    image: "/assets/images/game/reassemblingosiris/busiris.png"
+    alt: "Knossos map"
+
+  - label: "Thebes"
+    text: ""
+    image: "/assets/images/game/reassemblingosiris/thebes.jpg"
+    alt: "Thebes map"
+
+  - label: "Oxyrhynchus"
+    text: ""
+    image: "/assets/images/game/reassemblingosiris/oxyrhynchus.png"
+    alt: "Fishing scene"
+
+  - label: "Memphis"
+    text: ""
+    image: "/assets/images/game/reassemblingosiris/medea.png"
+    alt: "Placeholder image"
+
+  - label: "Avaris"
+    text: ""
+    image: "/assets/images/game/reassemblingosiris/medea.png"
+    alt: "Placeholder image"
+
+  - label: "Elephantine"
+    text: ""
+    image: "/assets/images/game/reassemblingosiris/medea.png"
+    alt: "Placeholder image"
+
+  - label: "Heliopolis"
+    text: ""
+    image: "/assets/images/game/reassemblingosiris/medea.png"
+    alt: "Placeholder image"
 ---
 
 
@@ -58,87 +104,16 @@ wip: true
 
 <div class="row g-4 align-items-center">
 
-{% include notecard.html label = "Abydos" 
-        text = "Abydos, one of ancient Egypt's most important sacred cities, was the principal cult center of Osiris. Located behind the Temple of Seti I, the Osireion is a monumental subterranean structure forming part of Seti I's funerary complex. Its central hall is built from massive granite monoliths with limestone walls faced in sandstone and roofed with large granite beams. At its center is a stone-paved island surrounded by a deep, water-filled channel, with a series of small chambers and a rear chamber beyond the main hall."
-        images = '
+{% for concept in page.concepts %}
+{% capture concept_images %}
         <div class="d-flex flex-wrap justify-content-center">
             <div class="col-12 p-2">
-                <img src="/assets/images/game/reassemblingosiris/abydos.png" alt="Osireion map" loading="lazy" decoding="async" class="img-fluid w-100">
+                <img src="{{ concept.image }}" alt="{{ concept.alt | default: concept.label }}" loading="lazy" decoding="async" class="img-fluid w-100">
             </div>
-        </div>'
-%}
-{% include notecard.html label = "Amarna" 
-        text = ""
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/reassemblingosiris/amarna.png" alt="Amarna map" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Busiris" 
-        text = ""
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/reassemblingosiris/busiris.png" alt="Knossos map" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Thebes" 
-        text = ""
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/reassemblingosiris/thebes.jpg" alt="Thebes map" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Oxyrhynchus" 
-        text = ""
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/reassemblingosiris/oxyrhynchus.png" alt="Fishing scene" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Memphis" 
-        text = ""
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/reassemblingosiris/medea.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Avaris" 
-        text = ""
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-               <img src="/assets/images/game/reassemblingosiris/medea.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Elephantine" 
-        text = ""
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/reassemblingosiris/medea.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Heliopolis" 
-        text = ""
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/reassemblingosiris/medea.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
+        </div>
+{% endcapture %}
+{% include notecard.html label=concept.label text=concept.text images=concept_images %}
+{% endfor %}
 
 
 {% include longcontent_card.html title = "Release Log"

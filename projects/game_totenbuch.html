@@ -2,6 +2,109 @@
 layout: page
 title: Totenbuch
 wip: true
+
+screenshots:
+  - image: "/assets/images/game/totenbuch/screeshot-procession.png"
+    alt: "The Funeral Procession level"
+  - image: "/assets/images/game/totenbuch/screeshot-dangers.png"
+    alt: "Dangers on the Road level"
+  - image: "/assets/images/game/totenbuch/procession-ending.gif"
+    alt: "Funeral Procession ending"
+  - image: "/assets/images/game/totenbuch/crocodile-minigame.gif"
+    alt: "Crocodile minigame"
+  - image: "/assets/images/game/totenbuch/survival-ending.gif"
+    alt: "Survival and Sustenance ending"
+concepts:
+  - label: "Guarding the Body"
+    text: "The body lies in its burial chamber, tended by Anubis and guarded by spells. Spells 151–154, plates LXXIV–LXXV."
+    image: "/assets/images/game/totenbuch/prologue.png"
+    alt: "Guarding the Body scroll icon"
+
+  - label: "The Funeral Procession"
+    text: "On the day of burial, the dead is carried to the tomb to go forth by day. Spells 1–15, plates I–VI."
+    image: "/assets/images/game/totenbuch/procession.png"
+    alt: "The Funeral Procession scroll icon"
+
+  - label: "The Night Journey"
+    text: "The lions of the horizon, the ba, the cat and the snake, the sun in Ra's boat. Spells 17, plates VII–XI."
+    image: "/assets/images/game/totenbuch/cosmos.png"
+    alt: "The Night Journey scroll icon"
+
+  - label: "The Councils"
+    text: "The councils of the gods, one after another. Spells 18, plates XI–XIII."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "Placeholder image"
+
+  - label: "Mouth and Heart"
+    text: "Spells for the mouth and the heart. Spells 21–30, plates XIV–XV."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "Mouth and Heart scroll icon"
+
+  - label: "Dangers on the Road"
+    text: "In the netherworld, crocodiles, snakes and insects threaten the deceased. Spells 31–42, plates XVI–XIX."
+    image: "/assets/images/game/totenbuch/dangers.png"
+    alt: "Dangers on the Road scroll icon"
+
+  - label: "Survival and Sustenance"
+    text: "In the netherworld, the dead needs his head, an upright world, air and water. Spells 43–63, plates XX–XXIII."
+    image: "/assets/images/game/totenbuch/survival.png"
+    alt: "Survival and Sustenance scroll icon"
+
+  - label: "Coming Forth by Day"
+    text: "Going out into the daylight. Spells 64–75, plates XXIII–XXVII."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "Placeholder image"
+
+  - label: "Transformations"
+    text: "Taking the forms of the falcon, the phoenix, the swallow and the snake. Spells 76–88, plates XXVIII–XXXIII."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "Placeholder image"
+
+  - label: "Ba and Tomb"
+    text: "The ba bird returns to the mummy, and goes out again. Spells 89–92, plates XXXIII."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "Placeholder image"
+
+  - label: "Thoth and the Boats"
+    text: "Thoth, the palette, and the boats of the sky. Spells 93–109, plates XXXIV–XXXIX."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "Placeholder image"
+
+  - label: "The Field of Offerings"
+    text: "Three registers framed by water: the offerings to the gods, the ploughing, sowing and reaping, and the boats to the landing. Spells 110, plates XL–XLII."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "The Field of Offerings scroll icon"
+
+  - label: "The Souls of the Towns"
+    text: "The souls of Pe, Nekhen and Hermopolis; Anubis leads the way. Spells 112–124, plates XLIII–XLV."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "Placeholder image"
+
+  - label: "The Lake of Fire"
+    text: "The lake of fire and its baboons, the caverns and the boats. Spells 126–143, plates LI–LIX."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "Placeholder image"
+
+  - label: "The Gates"
+    text: "The seven arits, the twenty-one portals, the house of Osiris. Spells 144–146, plates LX–LXVII."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "The Gates scroll icon"
+
+  - label: "The Fourteen Mounds"
+    text: "The fourteen mounds and their guardians. Spells 149, plates LXXI–LXXIII."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "The Fourteen Mounds scroll icon"
+
+  - label: "Thoth Opens the Sky"
+    text: "Thoth opens the doors of the sky. Spells 161, plates LXXVI."
+    image: "/assets/images/game/totenbuch/doors.png"
+    alt: "Thoth Opens the Sky scroll icon"
+
+  - label: "The Weighing of the Heart"
+    text: "Ma'at, the balance, the 42 judges, Thoth and Osiris. Spells 125, plates L."
+    image: "/assets/images/game/totenbuch/placeholder_scarab.png"
+    alt: "The Weighing of the Heart scroll icon"
+
 ---
 
 
@@ -14,6 +117,21 @@ wip: true
     img1_alt = "Totenbuch title screen"
     img1_link = "https://anonymoanemone.itch.io/totenbuch-game"
 %}
+
+<style>
+.scroll-map { scrollbar-width: none; -ms-overflow-style: none; }
+.scroll-map::-webkit-scrollbar { display: none; }
+</style>
+
+{% include section_head.html title="The Scroll" %}
+
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="section p-2 scroll-map" style="overflow-x: auto; overflow-y: hidden; direction: rtl;">
+            <img src="/assets/images/game/totenbuch/scroll-map.png" alt="Map of the full scroll" decoding="async" style="height: 300px; width: auto; max-width: none; display: block;">
+        </div>
+    </div>
+</div>
 
 {% include longcontent_card.html title = "Playtester's Guide"
         content = '
@@ -29,173 +147,17 @@ wip: true
         </div>'
 %}
 
-{% include section_head.html title="Ideas and Concepts" %}
+{% include section_head.html title="Screenshots and GIFs" %}
 
-<div class="row g-4 align-items-center">
-
-{% include notecard.html label = "Guarding the Body" 
-        text = "The body lies in its burial chamber, tended by Anubis and guarded by spells. Spells 151–154, plates LXXIV–LXXV."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/prologue.png" alt="Guarding the Body scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Funeral Procession" 
-        text = "On the day of burial, the dead is carried to the tomb to go forth by day. Spells 1–15, plates I–VI."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/procession.png" alt="The Funeral Procession scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Night Journey" 
-        text = "The lions of the horizon, the ba, the cat and the snake, the sun in Ra's boat. Spells 17, plates VII–XI."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/cosmos.png" alt="The Night Journey scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Councils" 
-        text = "The councils of the gods, one after another. Spells 18, plates XI–XIII."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Mouth and Heart" 
-        text = "Spells for the mouth and the heart. Spells 21–30, plates XIV–XV."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="Mouth and Heart scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Dangers on the Road" 
-        text = "In the netherworld, crocodiles, snakes and insects threaten the deceased. Spells 31–42, plates XVI–XIX."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/dangers.png" alt="Dangers on the Road scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Survival and Sustenance" 
-        text = "In the netherworld, the dead needs his head, an upright world, air and water. Spells 43–63, plates XX–XXIII."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/survival.png" alt="Survival and Sustenance scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Coming Forth by Day" 
-        text = "Going out into the daylight. Spells 64–75, plates XXIII–XXVII."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Transformations" 
-        text = "Taking the forms of the falcon, the phoenix, the swallow and the snake. Spells 76–88, plates XXVIII–XXXIII."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Ba and Tomb" 
-        text = "The ba bird returns to the mummy, and goes out again. Spells 89–92, plates XXXIII."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Thoth and the Boats" 
-        text = "Thoth, the palette, and the boats of the sky. Spells 93–109, plates XXXIV–XXXIX."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Field of Offerings" 
-        text = "Three registers framed by water: the offerings to the gods, the ploughing, sowing and reaping, and the boats to the landing. Spells 110, plates XL–XLII."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="The Field of Offerings scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Souls of the Towns" 
-        text = "The souls of Pe, Nekhen and Hermopolis; Anubis leads the way. Spells 112–124, plates XLIII–XLV."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Lake of Fire" 
-        text = "The lake of fire and its baboons, the caverns and the boats. Spells 126–143, plates LI–LIX."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="Placeholder image" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Gates" 
-        text = "The seven arits, the twenty-one portals, the house of Osiris. Spells 144–146, plates LX–LXVII."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="The Gates scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Fourteen Mounds" 
-        text = "The fourteen mounds and their guardians. Spells 149, plates LXXI–LXXIII."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="The Fourteen Mounds scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "Thoth Opens the Sky" 
-        text = "Thoth opens the doors of the sky. Spells 161, plates LXXVI."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/doors.png" alt="Thoth Opens the Sky scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-{% include notecard.html label = "The Weighing of the Heart" 
-        text = "Ma'at, the balance, the 42 judges, Thoth and Osiris. Spells 125, plates L."
-        images = '
-        <div class="d-flex flex-wrap justify-content-center">
-            <div class="col-12 p-2">
-                <img src="/assets/images/game/totenbuch/placeholder_scarab.png" alt="The Weighing of the Heart scroll icon" loading="lazy" decoding="async" class="img-fluid w-100">
-            </div>
-        </div>'
-%}
-
+<div class="row g-4 mb-4 justify-content-center">
+{% for shot in page.screenshots %}
+    <div class="col-12 col-md-6">
+        <div class="section p-2">
+            <img src="{{ shot.image }}" alt="{{ shot.alt }}" loading="lazy" decoding="async" class="img-fluid w-100">
+        </div>
+    </div>
+{% endfor %}
+</div>
 
 {% include longcontent_card.html title = "Release Log"
         content = '
